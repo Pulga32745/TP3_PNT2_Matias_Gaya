@@ -15,14 +15,15 @@
         <tr>
           <th>Nombre</th>
           <th>Email</th>
-          <th>Teléfono</th>
+          <th>Edad</th>
         </tr>
       </thead>
       <tbody>
         <tr v-for="u in usuarios" :key="u.id">
           <td>{{ u.nombre }}</td>
           <td>{{ u.email }}</td>
-          <td>{{ u.telefono || u.phone || '-' }}</td>
+          <td>{{ u.edad }}</td>
+          <td>{{ u.telefono}}</td>
         </tr>
       </tbody>
     </table>
